@@ -58,7 +58,7 @@ Arquitetura ponta a ponta que substituiu a consolidação manual de relatórios 
 
 `Power Query` · `Power Automate` · `Power BI` · `DAX` · `SharePoint` · `RLS`
 
-Repositório: https://github.com/bpb-bruno/is-governance-analytics/blob/main/README.pt-BR.md
+Repositório: https://github.com/bpb-bruno/is-governance-analytics
 
 ### Diagnóstico Operacional
 
