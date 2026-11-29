@@ -1,109 +1,121 @@
-# Olá, eu sou o Bruno Brito
+# Bruno P. Brito
 
-**BI Engineer & Data Analyst** com foco em soluções analíticas end-to-end, automação e tomada de decisão orientada a dados.
+**Engenharia analítica, governança de dados e BI** — construo soluções analíticas que conectam dados, processos, modelos semânticos, qualidade, segurança e apoio à decisão.
 
-Atuo na interseção entre **engenharia analítica, business intelligence e backend para dados**, transformando dados brutos em produtos analíticos confiáveis, escaláveis e acionáveis para áreas de negócio e liderança.
+Profissional generalista de Dados e IA, com foco em Engenharia Analítica, Governança de Dados, aplicações confiáveis de IA e soluções de apoio à decisão.
 
-## Tecnologias
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![VBA](https://img.shields.io/badge/VBA-867DB1?style=flat&logo=microsoft&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-003A8F?style=flat&logo=microsoft&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
+[English](README-en.md) · [LinkedIn](https://www.linkedin.com/in/brunopbrito) · [Email](mailto:contato@brunopbrito.com.br)
 
 ---
 
-## Foco Profissional
+## O que faço
 
-- Analytics Engineering / BI Engineering  
-- Modelagem de dados e métricas  
-- Dashboards executivos e automação de KPIs  
-- Pipelines analíticos e integração de fontes  
-- Soluções orientadas a negócio  
+Transformo fontes operacionais heterogêneas em produtos analíticos governados. Meu trabalho cobre o caminho completo: integração de fontes, transformação, modelagem dimensional, modelos semânticos, controles de qualidade, segurança de acesso e dashboards para negócio e liderança.
 
----
+Não trato BI como a camada final de uma stack de dados. Ele é uma camada de entrega de um processo maior, e as decisões por trás dele — separação de ambientes, segmentação de datasets, estratégia de atualização, acesso em nível de linha e qualidade de dados — concentram a maior parte do valor.
 
-## Stack Principal
+## Áreas de foco
 
-**Analytics & BI**  
-Power BI, DAX, KPIs, Data Modeling, Dashboards Executivos, Tableau, QlikView  
+- Engenharia analítica e engenharia de BI
+- Modelagem dimensional, modelos semânticos e definição de métricas
+- Governança de dados, qualidade de dados e segurança de acesso
+- Pipelines analíticos e integração de múltiplas fontes
+- Automação de processos operacionais
+- Soluções de apoio à decisão e relatórios executivos
+- Avaliação de modelos de IA e governança de IA (em desenvolvimento)
 
-**Data & Analytics Engineering**  
-SQL, ETL, Data Cleaning, Data Warehouse, Integração de APIs, Snowflake, BigQuery  
+## Stack
 
-**Automation & Backend**  
-Python, Flask, Excel Avançado, VBA, n8n  
+**Analytics e BI**
+Power BI, DAX, Power Query, modelos semânticos, esquema estrela, modelagem estrela/snowflake, RLS, dashboards executivos e operacionais
 
-**Cloud & Platforms**  
-AWS, Microsoft Azure, Google BigQuery, SAP, Pipefy  
+**Dados**
+SQL, SQL Server, Power BI Data Flows, ETL, tratamento de dados, modelagem dimensional, integração de múltiplas fontes
 
-**Machine Learning & AI**  
-Álgebra linear, Modelagem Preditiva, RLHF, Responsible AI Training (PyTorch, TensorFlow)
+**Automação e backend**
+Power Automate, SharePoint, Python, Flask, Excel avançado, VBA
 
----
+**IA e avaliação**
+Conceitos de LLM, anotação e revisão de dados, avaliação de respostas de modelos, critérios de precisão factual e segurança, fundamentos de RLHF e RLAIF
 
-## Projetos em Destaque
+**Em desenvolvimento**
+dbt, DuckDB, orquestração, CI/CD para dados, observabilidade de pipelines
 
-### 🔹 Samaritano Finanças
-**Plataforma Analítica Web (Python / Flask)**
+## Projetos em destaque
 
-Aplicação web para simulação de compra e venda de ativos financeiros, com foco em backend analítico e regras de negócio.
+### Arquitetura Analítica para Governança de Segurança da Informação
 
-- Autenticação segura e persistência de dados  
-- Integração com API externa de preços  
-- Lógica financeira e controle de portfólio  
+Arquitetura ponta a ponta que substituiu a consolidação manual de relatórios de governança por coleta automatizada, modelo semântico em camadas e dashboards governados.
 
-👉 Repositório:  
-https://github.com/bpb-bruno/samaritano-financas
+- Seis camadas, de 55 fontes de dados a 44 dashboards governados
+- 49 fluxos de automação divididos por intenção: monitoramento, criação, atualização e exclusão
+- 3 datasets independentes com 51 tabelas, segmentados por domínio, audiência e periodicidade
+- Esquema estrela reorganizado por propósito, com novos fatos associados automaticamente
+- Parâmetro único `Modo` alternando entre cargas DEV e PROD
+- Row-Level Security como segunda barreira de acesso, complementando permissões da plataforma
+- Verificações diárias de qualidade: pendências e linhas em branco tratadas antes de chegar ao dashboard
+- Ganho medido: 420 horas por ano, cerca de 0,205 FTE
 
----
+`Power Query` · `Power Automate` · `Power BI` · `DAX` · `SharePoint` · `RLS`
 
-### 🔹 Diagnóstico Operacional (Power BI)
-**Dashboard corporativo orientado à tomada de decisão**
+Repositório: https://github.com/bpb-bruno/is-governance-analytics
 
-Projeto de BI focado em automação de indicadores críticos e análise operacional.
+### Diagnóstico Operacional
 
-- KPIs: YTD, Rolling Year, Same Store  
-- Modelagem dimensional  
-- Otimização de performance em DAX  
+BI corporativo construído sobre milhões de registros, com foco em automação de indicadores críticos e análise operacional.
 
-👉 Repositório:  
-https://github.com/bpb-bruno/diagnostico-operacional
+- SQL Server como origem e Power BI Data Flows na ingestão
+- Modelo dimensional com inteligência de tempo
+- KPIs de YTD, rolling year e mesma loja
+- Otimização de performance em DAX e no modelo
 
----
+`Power BI` · `DAX` · `SQL Server` · `Data Flows` · `Modelagem Dimensional`
 
-### 🔹 Controle Financeiro Premium (Excel / VBA)
-**Automação financeira avançada em Excel**
+Repositório: https://github.com/bpb-bruno/diagnostico-operacional
 
-Sistema financeiro desenvolvido em Excel tratado como plataforma, não como planilha.
+### Samaritano Finanças
 
-- Integração com APIs  
-- Automação via VBA  
-- Foco em performance e segurança  
+Plataforma web para simulação de compra e venda de ativos financeiros, com foco em backend analítico e regras de negócio.
 
-👉 Repositório:  
-https://github.com/bpb-bruno/controle-financeiro-premium
+- Autenticação e persistência de dados
+- Integração com API externa de preços
+- Lógica financeira e controle de portfólio
 
----
+`Python` · `Flask` · `SQLite` · `REST API`
 
-## Formação & Fundamentos
+Repositório: https://github.com/bpb-bruno/samaritano-financas
 
-- Pós-graduação em **Economia**  
-- Graduação em **Análise e Desenvolvimento de Sistemas**  
-- **CS50 – Introduction to Computer Science (Harvard / edX)**  
+### Controle Financeiro Premium
 
----
+Sistema financeiro em Excel tratado como plataforma, não como planilha.
+
+- Automação por macros com VBA
+- Projeções e lógica financeira
+- Tratamento de erros e proteção de dados
+
+`Excel` · `VBA` · `Lógica de Negócio`
+
+Repositório: https://github.com/bpb-bruno/controle-financeiro-premium
+
+## Em construção
+
+Uma carteira enxuta que acrescenta engenharia e avaliação de IA sobre a base analítica, em vez de repetir dashboards:
+
+- **DataTrust Pipeline** — ingestão, validação de schema e qualidade, linhagem, catálogo de métricas e dashboard de confiabilidade
+- **PolicyLens** — assistente RAG sobre documentação fictícia de políticas, com resposta baseada em fontes e recusa quando não há evidência
+- **TrustEval Lab** — laboratório de avaliação de aplicações com LLM: factualidade, groundedness, consistência, qualidade de recusa, latência e custo
+- **ContractGuard** — análise de contratos de dados que identifica alterações incompatíveis de schema e os consumidores afetados
+
+## Formação
+
+- Especialização em **Engenharia de Software**
+- Pós-graduação em **Economia**
+- Graduação em **Análise e Desenvolvimento de Sistemas**
+- **CS50 — Introduction to Computer Science** (Harvard / edX)
 
 ## Contato
 
-- LinkedIn: https://www.linkedin.com/in/brunopbrito
-- Email: contato@brunopbrito.com.br  
+- LinkedIn: [brunopbrito](https://www.linkedin.com/in/brunopbrito)
+- Email: contato@brunopbrito.com.br
 
 ---
-
-> *Este GitHub representa minha evolução prática em engenharia analítica, BI e automação. Estou sempre aprimorando projetos existentes e desenvolvendo novas soluções orientadas a dados.*
